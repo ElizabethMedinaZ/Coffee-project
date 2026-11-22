@@ -1,4 +1,3 @@
-// Bebidas de respaldo: se muestran cuando la API no responde.
 export const bebidasRespaldo = {
   hot: [
     {

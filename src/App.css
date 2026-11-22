@@ -150,6 +150,7 @@ body {
   color: var(--cafe-medio);
 }
 
+/* Sección de bebidas (API) */
 .bebidas {
   margin-top: 3rem;
 }
@@ -225,6 +226,66 @@ body {
   margin: 0;
   font-size: 0.85rem;
   color: var(--cafe-medio);
+}
+
+/* Navegación (React Router) */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.menu a.active {
+  background: var(--acento);
+  border-color: var(--acento);
+}
+
+.ver-detalle {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--cafe-medio);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ver-detalle:hover {
+  color: var(--acento);
+}
+
+.detalle {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.detalle h2 {
+  color: var(--cafe-oscuro);
+}
+
+.volver {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--cafe-medio);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.volver:hover {
+  color: var(--acento);
 }
 
 .pie {
