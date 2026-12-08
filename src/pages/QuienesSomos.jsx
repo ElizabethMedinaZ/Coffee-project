@@ -31,10 +31,10 @@ function QuienesSomos() {
     },
     {
       nombre: "Amaro Ortiz Shirley Dominick",
-      cargo: "Cargo: Eeeh",
+      cargo: "Cargo: Apoyo emocional",
       foto: `${import.meta.env.BASE_URL}integrantes/Integrante5.jpg.jpeg`,
       biografia:
-        "Eeeeeh"
+        "Mantuvo alimentado y cuerdo al desarrollador, gracias por tanto, perdón por tan poco"
     }
   ];
 
