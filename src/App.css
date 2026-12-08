@@ -294,3 +294,146 @@ body {
   font-size: 0.85rem;
   color: var(--cafe-medio);
 }
+
+.quienes-somos {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(62, 39, 35, 0.08);
+  text-align: center;
+}
+
+.quienes-somos h2 {
+  color: var(--cafe-oscuro);
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.quienes-somos > p {
+  color: #5f5048;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+}
+
+.quienes-somos h3 {
+  display: inline-block;
+  background: #f3e5d8;
+  color: var(--cafe-oscuro);
+  padding: 0.7rem 1.8rem;
+  border-radius: 8px;
+  font-size: 1.15rem;
+  margin-top: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.quienes-somos h3 + p {
+  color: #66554c;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto 1.2rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--borde);
+}
+
+.quienes-somos h3:last-of-type + p {
+  border-bottom: none;
+}
+.contacto {
+  max-width: 680px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(62, 39, 35, 0.08);
+}
+
+.contacto h2 {
+  color: var(--cafe-oscuro);
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.contacto > p {
+  text-align: center;
+  color: #6d5b50;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.formulario label {
+  color: var(--cafe-oscuro);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--crema);
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  border-color: var(--cafe-medio);
+  box-shadow: 0 0 0 3px rgba(109, 76, 65, 0.12);
+  background: #fff;
+}
+
+.formulario textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.formulario button {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background: var(--cafe-oscuro);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background: var(--cafe-medio);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .quienes-somos,
+  .contacto {
+    padding: 1.3rem;
+    margin: 1rem auto;
+  }
+
+  .quienes-somos h2,
+  .contacto h2 {
+    font-size: 1.6rem;
+  }
+}
