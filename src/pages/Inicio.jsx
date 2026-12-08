@@ -1,3 +1,4 @@
+
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { cafes } from "../data";
@@ -44,6 +45,7 @@ function Inicio() {
   const [ciudad, setCiudad] = useState("");
   const [tipo, setTipo] = useState("");
   const [orden, setOrden] = useState("nombre");
+  const [cantidadVisible, setCantidadVisible] = useState("6");
 
   const resultados = useMemo(() => {
     const termino = normalizar(busqueda.trim());
@@ -53,8 +55,10 @@ function Inicio() {
         termino === "" ||
         normalizar(cafe.nombre).includes(termino) ||
         normalizar(cafe.descripcion).includes(termino);
+
       const coincideCiudad = ciudad === "" || cafe.ciudad === ciudad;
       const coincideTipo = tipo === "" || cafe.tipo === tipo;
+
       return coincideTexto && coincideCiudad && coincideTipo;
     });
 
@@ -69,13 +73,18 @@ function Inicio() {
     return filtrados;
   }, [busqueda, ciudad, tipo, orden]);
 
+  const resultadosVisibles =
+    cantidadVisible === "todos"
+      ? resultados
+      : resultados.slice(0, Number(cantidadVisible));
+
   useEffect(() => {
     console.log(`☕ Página de inicio cargada con ${cafes.length} cafés`);
   }, []);
 
   useEffect(() => {
     console.log("🔎 Filtros actuales:", { busqueda, ciudad, tipo, orden });
-    console.log(`Mostrando ${resultados.length} de ${cafes.length} cafés`);
+    console.log(`Mostrando ${resultadosVisibles.length} de ${resultados.length} resultados`);
     console.table(
       resultados.map(({ nombre, ciudad, tipo, calificacion }) => ({
         nombre,
@@ -84,7 +93,7 @@ function Inicio() {
         calificacion,
       }))
     );
-  }, [resultados, busqueda, ciudad, tipo, orden]);
+  }, [resultados, resultadosVisibles.length, busqueda, ciudad, tipo, orden]);
 
   function limpiarFiltros() {
     setBusqueda("");
@@ -145,15 +154,33 @@ function Inicio() {
         </button>
       </section>
 
+      <div className="selector-cantidad">
+        <label htmlFor="cantidad">Mostrar cafeterías:</label>
+
+        <select
+          id="cantidad"
+          value={cantidadVisible}
+          onChange={(e) => setCantidadVisible(e.target.value)}
+        >
+          <option value="3">3 cafeterías</option>
+          <option value="6">6 cafeterías</option>
+          <option value="9">9 cafeterías</option>
+          <option value="12">12 cafeterías</option>
+          <option value="todos">Todas</option>
+        </select>
+      </div>
+
       <p className="contador" aria-live="polite">
-        Mostrando {resultados.length} de {cafes.length} cafés
+        Mostrando {resultadosVisibles.length} de {resultados.length} cafés
       </p>
 
       <section className="lista" aria-label="Resultados">
         {resultados.length === 0 ? (
           <p className="vacio">No se encontraron cafés con esos filtros.</p>
         ) : (
-          resultados.map((cafe) => <TarjetaCafe key={cafe.nombre} cafe={cafe} />)
+          resultadosVisibles.map((cafe) => (
+            <TarjetaCafe key={cafe.nombre} cafe={cafe} />
+          ))
         )}
       </section>
     </>

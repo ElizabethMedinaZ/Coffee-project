@@ -34,7 +34,7 @@ function QuienesSomos() {
       cargo: "Cargo: Eeeh",
       foto: `${import.meta.env.BASE_URL}integrantes/Integrante5.jpg.jpeg`,
       biografia:
-        "Eeeeeeeeh."
+        "Eeeeeh"
     }
   ];
 

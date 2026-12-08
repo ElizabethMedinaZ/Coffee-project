@@ -491,5 +491,44 @@ body {
   .foto-integrante {
     height: 220px;
   }
+
+.selector-cantidad {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin: 25px 0;
+  padding: 18px 22px;
+  background: #f3e4d5;
+  border: 2px solid #d6b99d;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(62, 39, 35, 0.12);
+}
+
+.selector-cantidad label {
+  color: #3e2723;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.selector-cantidad select {
+  padding: 12px 18px;
+  background: #fffaf5;
+  color: #4e342e;
+  border: 2px solid #a66b3f;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.selector-cantidad select:hover {
+  background: #ead2bb;
+  border-color: #6d4c41;
+}
+
+.selector-cantidad select:focus {
+  outline: 3px solid #d98324;
+}
 }
 
