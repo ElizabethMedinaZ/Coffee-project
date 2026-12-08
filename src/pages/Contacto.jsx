@@ -5,8 +5,8 @@ function Contacto() {
       <h2>📩 Contáctanos</h2>
 
       <p>
-        ¿Conoces una cafetería que debería aparecer
-        en nuestra lista? ¡Nos encantaría conocerla!
+        ¿Tienes alguna sugerencia o conoces una
+        cafetería que deberíamos agregar?
       </p>
 
       <form className="formulario">

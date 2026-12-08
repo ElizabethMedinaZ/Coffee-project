@@ -45,8 +45,10 @@ function App() {
         </Routes>
       </main>
 
-      <footer className="pie">
-        <p>Profe, no puse el café de la Cacho, no me repruebe plis
+       <footer className="pie">
+        <p>
+          Profe, no puse el café de la Cacho, no me repruebe plis.
+        </p>
       </footer>
     </>
   );
