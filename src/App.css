@@ -1,3 +1,4 @@
+
 :root {
   --cafe-oscuro: #3e2723;
   --cafe-medio: #6d4c41;
@@ -343,6 +344,7 @@ body {
 .quienes-somos h3:last-of-type + p {
   border-bottom: none;
 }
+
 .contacto {
   max-width: 680px;
   margin: 2rem auto;
@@ -437,3 +439,57 @@ body {
     font-size: 1.6rem;
   }
 }
+
+
+/* Distribución de integrantes: 3 arriba y 2 abajo */
+.equipo-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+}
+
+.integrante-card {
+  grid-column: span 2;
+  background: #fffaf5;
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+/* Centrar los dos últimos integrantes */
+.integrante-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.integrante-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+/* Fotografías rectangulares */
+.foto-integrante {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+  .equipo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .integrante-card,
+  .integrante-card:nth-child(4),
+  .integrante-card:nth-child(5) {
+    grid-column: 1;
+  }
+
+  .foto-integrante {
+    height: 220px;
+  }
+}
+
