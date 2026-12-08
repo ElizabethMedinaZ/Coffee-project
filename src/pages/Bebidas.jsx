@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { bebidasRespaldo } from "../bebidasRespaldo";
+import { bebidasRespaldo } from "../BebidasRespaldo.js";
 
 const URL_BEBIDAS = "https://api.sampleapis.com/coffee";
 
@@ -8,8 +8,7 @@ function Bebidas() {
   const [bebidas, setBebidas] = useState([]);
   const [cargando, setCargando] = useState(true);
   const [error, setError] = useState(null);
-  const [intento, setIntento] = useState(0); // sube de 1 en 1 para reintentar
-
+  const [intento, setIntento] = useState(0); 
   useEffect(() => {
     const controlador = new AbortController();
 
